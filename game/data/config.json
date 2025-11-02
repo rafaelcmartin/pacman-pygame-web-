@@ -1,0 +1,165 @@
+{
+  "lives": 3,
+  "frightened_seconds_by_level": [
+    6,
+    5,
+    4,
+    3,
+    2
+  ],
+  "speeds": {
+    "player": 1.0,
+    "ghost_normal": 0.96,
+    "ghost_frightened": 0.65,
+    "tunnel_multiplier": 0.5
+  },
+  "scatter_chase_schedule": {
+    "1": [
+      [
+        "scatter",
+        7
+      ],
+      [
+        "chase",
+        20
+      ],
+      [
+        "scatter",
+        7
+      ],
+      [
+        "chase",
+        20
+      ],
+      [
+        "scatter",
+        5
+      ],
+      [
+        "chase",
+        20
+      ],
+      [
+        "scatter",
+        5
+      ],
+      [
+        "chase",
+        -1
+      ]
+    ],
+    "2-4": [
+      [
+        "scatter",
+        7
+      ],
+      [
+        "chase",
+        20
+      ],
+      [
+        "scatter",
+        7
+      ],
+      [
+        "chase",
+        20
+      ],
+      [
+        "scatter",
+        5
+      ],
+      [
+        "chase",
+        20
+      ],
+      [
+        "scatter",
+        1
+      ],
+      [
+        "chase",
+        -1
+      ]
+    ],
+    "5+": [
+      [
+        "scatter",
+        5
+      ],
+      [
+        "chase",
+        20
+      ],
+      [
+        "scatter",
+        5
+      ],
+      [
+        "chase",
+        20
+      ],
+      [
+        "scatter",
+        5
+      ],
+      [
+        "chase",
+        20
+      ],
+      [
+        "scatter",
+        1
+      ],
+      [
+        "chase",
+        -1
+      ]
+    ]
+  },
+  "ghost_release": {
+    "blinky_delay": 0.0,
+    "pinky_delay": 0.5,
+    "inky_dot_counter": {
+      "early": 30,
+      "late": 20
+    },
+    "clyde_dot_counter": {
+      "early": 60,
+      "late": 40
+    },
+    "late_level_from": 5
+  },
+  "fruit_by_level": {
+    "1": {
+      "name": "Cereja",
+      "points": 100,
+      "spawn_windows": [
+        [
+          30,
+          45
+        ]
+      ]
+    },
+    "2": {
+      "name": "Morango",
+      "points": 300,
+      "spawn_windows": [
+        [
+          30,
+          45
+        ]
+      ]
+    },
+    "3": {
+      "name": "Laranja",
+      "points": 500,
+      "spawn_windows": [
+        [
+          30,
+          45
+        ]
+      ]
+    }
+  }
+}
